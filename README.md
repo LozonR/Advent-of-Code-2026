@@ -5,3 +5,6 @@ I wrote some dogshit unoptimal ass solution but it works for both parts so that'
 
 ## Day 2
 The hardest part was understanding the problem ngl
+
+## Day 3
+This is kind of embarrassingly bad
