@@ -8,3 +8,6 @@ The hardest part was understanding the problem ngl
 
 ## Day 3
 This is kind of embarrassingly bad
+
+## Day 4
+Had to do this one the next day because I was really tired at midnight
