@@ -10,13 +10,12 @@ class Solution:
 
         buttons.append("[*1]")
         result = {0}
-        i = 0
+
         while True:
             old_result = result.copy()
             result = result.union(set(chain.from_iterable([[self.calc_button(val, button) for val in result] for button in buttons])))
-            if i != 0 and result == old_result:
+            if result == old_result:
                 break
-            i += 1
 
         return reduce(lambda a, b: a + b, result, 0)
 
